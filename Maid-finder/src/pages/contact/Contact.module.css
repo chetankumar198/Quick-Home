@@ -1,0 +1,151 @@
+/* ============================================================
+   CONTACT PAGE — Modern Professional UI
+============================================================ */
+
+.contactContainer {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.contactBox {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 18px;
+  border: 1px solid #e5eaf0;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.contactBox h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.contactBox p {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+/* ============================================================
+   FORM
+============================================================ */
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #d8dee9;
+  background: #f7f9fc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #007bff;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+}
+
+.textarea {
+  height: 130px;
+  resize: none;
+}
+
+.submitButton {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  padding: 14px;
+  border: none;
+  font-size: 17px;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.submitButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,123,255,0.35);
+}
+
+/* ============================================================
+   HELP SECTION
+============================================================ */
+
+.helpSection {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e5eaf0;
+}
+
+.helpSection h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.helpSection p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.helpLink {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 600;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.helpLink:hover {
+  text-decoration: underline;
+}
+
+.emailLink {
+  color: #007bff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.emailLink:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 600px) {
+  .contactBox {
+    padding: 22px;
+  }
+
+  .contactBox h1 {
+    font-size: 26px;
+  }
+}

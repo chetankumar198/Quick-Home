@@ -1,0 +1,71 @@
+@import "leaflet/dist/leaflet.css";
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================
+   THEME VARIABLES
+============================ */
+
+/* LIGHT MODE (DEFAULT) */
+/* default (light) */
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --card: #f7f9fc;
+  --border: #e5e7eb;
+}
+
+/* dark mode */
+html[data-theme="dark"] {
+  --bg: #0b1220;
+  --text: #e5e7eb;
+  --card: #111827;
+  --border: rgba(255,255,255,0.1);
+}
+
+/* apply globally */
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --card: #020617;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --border: #1e293b;
+  --accent: #60a5fa;
+}
+
+/* ============================
+   BASE STYLES
+============================ */
+
+html,
+body {
+  height: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}

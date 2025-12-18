@@ -1,0 +1,314 @@
+/* ============================================================
+   MAIN LAYOUT
+============================================================ */
+.heroSection {
+    margin-top: 80px;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    align-items: flex-start;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+
+/* ============================================================
+   LEFT — BEAUTIFUL IMAGE GRID
+============================================================ */
+.leftGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    width: 46%;
+}
+
+.gridItem {
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gridItem img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.gridItem:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.20);
+}
+
+/* ============================================================
+   RIGHT — TEXT CONTENT
+============================================================ */
+.rightContent {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 18px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.heading {
+    font-size: 42px;
+    line-height: 52px;
+    font-weight: 700;
+    color: #141414;
+}
+
+.heading span {
+    color: #007BFF;
+}
+
+/* Premium pulse animation on “30 minutes” */
+.timePulse {
+    display: inline-block;
+    font-weight: 800;
+    background: linear-gradient(90deg, #007bff, #00e0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: pulseGlow 2.4s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+    0% { text-shadow: 0 0 0px rgba(0, 140, 255, 0.2); }
+    50% { text-shadow: 0 0 14px rgba(0, 140, 255, 0.55); }
+    100% { text-shadow: 0 0 0px rgba(0, 140, 255, 0.2); }
+}
+
+/* ============================================================
+   GLASS CARD SECTION
+============================================================ */
+.infoCard {
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 22px;
+    padding: 28px;
+    margin-top: 16px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(230, 230, 230, 0.5);
+    backdrop-filter: blur(18px);
+}
+
+.sectionLabel {
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.freeText {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 6px;
+    background: linear-gradient(90deg, #007bff, #00bbff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    margin-top: 14px;
+    color: #4a5568;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ============================================================
+   SERVICE BUBBLES (Premium Circular Buttons)
+============================================================ */
+.serviceRow {
+    display: flex;
+    gap: 40px;
+    margin-top: 24px;
+}
+
+.serviceCard {
+    text-align: center;
+    cursor: pointer;
+    transition: transform .3s ease, opacity .3s ease;
+}
+
+.serviceCard:hover {
+    transform: translateY(-6px);
+}
+
+.serviceCard p {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Big Circular Bubble */
+.serviceCircle {
+    width: 150px;
+    height: 150px;
+
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e9f4ff, #ffffff);
+    border: 2px solid #cce7ff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 8px 22px rgba(0, 150, 255, 0.18);
+
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.serviceCircle:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 26px rgba(0, 150, 255, 0.25);
+}
+
+.serviceCircle img {
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+}
+
+/* ============================================================
+   MODAL OVERLAY
+============================================================ */
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 400;
+}
+
+/* ============================================================
+   MODAL BOX
+============================================================ */
+.modalBox {
+    width: 380px;
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+.genderOptions {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+.genderOption {
+    transition: transform .35s ease;
+    cursor: pointer;
+}
+
+.genderOption:hover {
+    transform: scale(1.12);
+}
+
+.genderOption img {
+    width: 60px;
+    height: 60px;
+}
+
+.qtyRow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.qtyRow button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.addBtn {
+    margin-top: 16px;
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.addBtn:hover {
+    background: #005ecb;
+}
+
+.closeBtn {
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.closeBtn:hover {
+    background: #c9302c;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+============================================================ */
+@media (max-width: 992px) {
+    .heroSection {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .leftGrid {
+        width: 90%;
+    }
+
+    .rightContent {
+        width: 90%;
+        text-align: center;
+    }
+
+    .serviceRow {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .heading {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .serviceCircle {
+        width: 120px;
+        height: 120px;
+    }
+
+    .serviceCircle img {
+        width: 70px;
+        height: 70px;
+    }
+}

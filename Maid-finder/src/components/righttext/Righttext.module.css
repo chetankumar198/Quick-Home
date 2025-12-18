@@ -1,0 +1,207 @@
+.section {
+  padding: 40px 20px;
+  max-width: 1180px;
+  margin: auto;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* ==== Scroll Section ==== */
+.scrollRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.arrowBtn {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: transform .15s;
+}
+
+.arrowBtn:hover {
+  transform: scale(1.08);
+}
+
+.cardsWrapper {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+.cardsWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==== Card ==== */
+.card {
+  min-width: 240px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.cardImg {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.cardBody {
+  padding: 14px;
+}
+
+.cardName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.cardPrice {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.bookBtn {
+  width: 100%;
+  padding: 10px;
+  background: #111827;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity .15s;
+}
+
+.bookBtn:hover {
+  opacity: .85;
+}
+
+/* ==== Modal ==== */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15,23,42,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal {
+  background: #fff;
+  padding: 22px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+}
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Gender Selection */
+.genderRow {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.genderCard {
+  width: 100px;
+  padding: 14px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s;
+}
+
+.genderCard img {
+  width: 60px;
+  height: 60px;
+}
+
+.genderCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Confirmation Summary */
+.summaryBox {
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: #111827;
+}
+
+.qtyRow {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.qtyRow button {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.qtyRow span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Add to Cart Button */
+.addCartBtn {
+  width: 100%;
+  background: #111827;
+  color: #fff;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.closeBtn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+}
